@@ -58,7 +58,7 @@ function EditorContainer(props) {
   const snippetId = snippet && snippet.id
   React.useEffect(() => {
     const snippetPath = '/' + (snippetId || '')
-    if (snippetPath === props.router.asPath) {
+    if (snippetPath === props.router.pathname) {
       return
     }
     
